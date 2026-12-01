@@ -1,0 +1,275 @@
+#NEXUS
+[R-package APE, Tue Nov 17 16:18:34 2026]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 131;
+	TAXLABELS
+		Nycticebus_pygmaeus
+		Nycticebus_kayan
+		Nycticebus_menagensis
+		Nycticebus_bengalensis
+		Nycticebus_coucang
+		Nycticebus_javanicus
+		Loris_tardigradus
+		Loris_lydekkerianus
+		Galagoides_demidovii
+		Galagoides_orinus
+		Galagoides_thomasi
+		Galago_matschiei
+		Galago_moholi
+		Galago_senegalensis
+		Galago_gallarum
+		Galagoides_cocos
+		Galagoides_rondoensis
+		Galagoides_granti
+		Galagoides_zanzibaricus
+		Sciurocheirus_gabonensis
+		Sciurocheirus_alleni
+		Sciurocheirus_makandensis
+		Otolemur_garnettii
+		Otolemur_crassicaudatus
+		Euoticus_pallidus
+		Euoticus_elegantulus
+		Perodicticus_potto
+		Arctocebus_calabarensis
+		Arctocebus_aureus
+		Daubentonia_madagascariensis
+		Indri_indri
+		Propithecus_perrieri
+		Propithecus_coronatus
+		Propithecus_diadema
+		Propithecus_edwardsi
+		Propithecus_coquereli
+		Propithecus_tattersalli
+		Propithecus_candidus
+		Propithecus_verreauxi
+		Propithecus_deckenii
+		Avahi_peyrierasi
+		Avahi_laniger
+		Avahi_betsileo
+		Avahi_mooreorum
+		Avahi_cleesei
+		Avahi_occidentalis
+		Avahi_meridionalis
+		Avahi_unicolor
+		Avahi_ramanantsoavanai
+		Palaeopropithecus_ingens
+		Archaeolemur_majori
+		Archaeolemur_edwardsi
+		Megaladapis_edwardsi
+		Varecia_variegata
+		Varecia_rubra
+		Lemur_catta
+		Prolemur_simus
+		Hapalemur_aureus
+		Hapalemur_occidentalis
+		Hapalemur_alaotrensis
+		Hapalemur_griseus
+		Hapalemur_meridionalis
+		Eulemur_macaco
+		Eulemur_flavifrons
+		Eulemur_coronatus
+		Eulemur_rubriventer
+		Eulemur_mongoz
+		Eulemur_collaris
+		Eulemur_cinereiceps
+		Eulemur_rufus
+		Eulemur_rufifrons
+		Eulemur_fulvus
+		Eulemur_sanfordi
+		Eulemur_albifrons
+		Phaner_parienti
+		Phaner_pallescens
+		Phaner_electromontis
+		Phaner_furcifer
+		Lepilemur_mustelinus
+		Lepilemur_jamesorum
+		Lepilemur_ankaranensis
+		Lepilemur_scottorum
+		Lepilemur_betsileo
+		Lepilemur_petteri
+		Lepilemur_milanoii
+		Lepilemur_sahamalazensis
+		Lepilemur_mittermeieri
+		Lepilemur_dorsalis
+		Lepilemur_septentrionalis
+		Lepilemur_hollandorum
+		Lepilemur_edwardsi
+		Lepilemur_grewcockorum
+		Lepilemur_otto
+		Lepilemur_fleuretae
+		Lepilemur_microdon
+		Lepilemur_leucopus
+		Lepilemur_seali
+		Lepilemur_aeeclis
+		Lepilemur_tymerlachsoni
+		Lepilemur_randrianasoloi
+		Lepilemur_wrightae
+		Lepilemur_ruficaudatus
+		Lepilemur_hubbardorum
+		Lepilemur_ahmansonorum
+		Cheirogaleus_sibreei
+		Cheirogaleus_medius
+		Cheirogaleus_minusculus
+		Cheirogaleus_major
+		Cheirogaleus_crossleyi
+		Cheirogaleus_lavasoensis
+		Mirza_zaza
+		Mirza_coquereli
+		Microcebus_murinus
+		Microcebus_margotmarshae
+		Microcebus_griseorufus
+		Microcebus_jollyae
+		Microcebus_macarthurii
+		Microcebus_ravelobensis
+		Microcebus_danfossi
+		Microcebus_mamiratra
+		Microcebus_sambiranensis
+		Microcebus_arnholdi
+		Microcebus_tanosi
+		Microcebus_gerpi
+		Microcebus_tavaratra
+		Microcebus_berthae
+		Microcebus_myoxinus
+		Microcebus_rufus
+		Microcebus_simmonsi
+		Microcebus_lehilahytsara
+		Allocebus_trichotis
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Nycticebus_pygmaeus,
+		2	Nycticebus_kayan,
+		3	Nycticebus_menagensis,
+		4	Nycticebus_bengalensis,
+		5	Nycticebus_coucang,
+		6	Nycticebus_javanicus,
+		7	Loris_tardigradus,
+		8	Loris_lydekkerianus,
+		9	Galagoides_demidovii,
+		10	Galagoides_orinus,
+		11	Galagoides_thomasi,
+		12	Galago_matschiei,
+		13	Galago_moholi,
+		14	Galago_senegalensis,
+		15	Galago_gallarum,
+		16	Galagoides_cocos,
+		17	Galagoides_rondoensis,
+		18	Galagoides_granti,
+		19	Galagoides_zanzibaricus,
+		20	Sciurocheirus_gabonensis,
+		21	Sciurocheirus_alleni,
+		22	Sciurocheirus_makandensis,
+		23	Otolemur_garnettii,
+		24	Otolemur_crassicaudatus,
+		25	Euoticus_pallidus,
+		26	Euoticus_elegantulus,
+		27	Perodicticus_potto,
+		28	Arctocebus_calabarensis,
+		29	Arctocebus_aureus,
+		30	Daubentonia_madagascariensis,
+		31	Indri_indri,
+		32	Propithecus_perrieri,
+		33	Propithecus_coronatus,
+		34	Propithecus_diadema,
+		35	Propithecus_edwardsi,
+		36	Propithecus_coquereli,
+		37	Propithecus_tattersalli,
+		38	Propithecus_candidus,
+		39	Propithecus_verreauxi,
+		40	Propithecus_deckenii,
+		41	Avahi_peyrierasi,
+		42	Avahi_laniger,
+		43	Avahi_betsileo,
+		44	Avahi_mooreorum,
+		45	Avahi_cleesei,
+		46	Avahi_occidentalis,
+		47	Avahi_meridionalis,
+		48	Avahi_unicolor,
+		49	Avahi_ramanantsoavanai,
+		50	Palaeopropithecus_ingens,
+		51	Archaeolemur_majori,
+		52	Archaeolemur_edwardsi,
+		53	Megaladapis_edwardsi,
+		54	Varecia_variegata,
+		55	Varecia_rubra,
+		56	Lemur_catta,
+		57	Prolemur_simus,
+		58	Hapalemur_aureus,
+		59	Hapalemur_occidentalis,
+		60	Hapalemur_alaotrensis,
+		61	Hapalemur_griseus,
+		62	Hapalemur_meridionalis,
+		63	Eulemur_macaco,
+		64	Eulemur_flavifrons,
+		65	Eulemur_coronatus,
+		66	Eulemur_rubriventer,
+		67	Eulemur_mongoz,
+		68	Eulemur_collaris,
+		69	Eulemur_cinereiceps,
+		70	Eulemur_rufus,
+		71	Eulemur_rufifrons,
+		72	Eulemur_fulvus,
+		73	Eulemur_sanfordi,
+		74	Eulemur_albifrons,
+		75	Phaner_parienti,
+		76	Phaner_pallescens,
+		77	Phaner_electromontis,
+		78	Phaner_furcifer,
+		79	Lepilemur_mustelinus,
+		80	Lepilemur_jamesorum,
+		81	Lepilemur_ankaranensis,
+		82	Lepilemur_scottorum,
+		83	Lepilemur_betsileo,
+		84	Lepilemur_petteri,
+		85	Lepilemur_milanoii,
+		86	Lepilemur_sahamalazensis,
+		87	Lepilemur_mittermeieri,
+		88	Lepilemur_dorsalis,
+		89	Lepilemur_septentrionalis,
+		90	Lepilemur_hollandorum,
+		91	Lepilemur_edwardsi,
+		92	Lepilemur_grewcockorum,
+		93	Lepilemur_otto,
+		94	Lepilemur_fleuretae,
+		95	Lepilemur_microdon,
+		96	Lepilemur_leucopus,
+		97	Lepilemur_seali,
+		98	Lepilemur_aeeclis,
+		99	Lepilemur_tymerlachsoni,
+		100	Lepilemur_randrianasoloi,
+		101	Lepilemur_wrightae,
+		102	Lepilemur_ruficaudatus,
+		103	Lepilemur_hubbardorum,
+		104	Lepilemur_ahmansonorum,
+		105	Cheirogaleus_sibreei,
+		106	Cheirogaleus_medius,
+		107	Cheirogaleus_minusculus,
+		108	Cheirogaleus_major,
+		109	Cheirogaleus_crossleyi,
+		110	Cheirogaleus_lavasoensis,
+		111	Mirza_zaza,
+		112	Mirza_coquereli,
+		113	Microcebus_murinus,
+		114	Microcebus_margotmarshae,
+		115	Microcebus_griseorufus,
+		116	Microcebus_jollyae,
+		117	Microcebus_macarthurii,
+		118	Microcebus_ravelobensis,
+		119	Microcebus_danfossi,
+		120	Microcebus_mamiratra,
+		121	Microcebus_sambiranensis,
+		122	Microcebus_arnholdi,
+		123	Microcebus_tanosi,
+		124	Microcebus_gerpi,
+		125	Microcebus_tavaratra,
+		126	Microcebus_berthae,
+		127	Microcebus_myoxinus,
+		128	Microcebus_rufus,
+		129	Microcebus_simmonsi,
+		130	Microcebus_lehilahytsara,
+		131	Allocebus_trichotis
+	;
+	TREE * UNTITLED = [&R] (((((1:2.789676,2:2.789676):2.30941,(3:1.127346,((4:0.0460523,5:0.0460523):1.00878,6:1.0548323):0.0725137):3.97174):9.18166,(7:0.906246,8:0.906246):13.3745):5.84243,(((((9:0.190416,10:0.190416):4.72088,11:4.911296):5.58542,((12:2.089946,(13:0.519666,(14:0.336603,15:0.336603):0.183063):1.57028):5.60334,(((16:2.656646,17:2.656646):1.03493,(18:1.681626,19:1.681626):2.00995):2.42899,(((20:0.122873,21:0.122873):3.97715,22:4.100023):0.059033,(23:1.790216,24:1.790216):2.36884):1.96151):1.57272):2.80343):2.88057,(25:1.492886,26:1.492886):11.8844):5.35392,(27:10.933056,(28:0.492156,29:0.492156):10.4409):7.79815):1.39197):27.8709,(30:38.327216,(((31:11.564766,((((32:0.707101,33:0.707101):0.732335,(34:0.400816,35:0.400816):1.03862):2.75423,((36:1.095097,37:1.095097):0.651519,((38:0.062086,39:0.062086):0.2712,40:0.333286):1.41333):2.44705):4.4783,(((41:0.884916,42:0.884916):1.87779,((43:0.133784,44:0.133784):1.80524,((45:0.296502,46:0.296502):0.643299,(47:0.035876,48:0.035876):0.903925):0.999223):0.823682):3.90345,49:6.666156):2.00581):2.8928):2.43403,(50:12.171276,(51:0.092376,52:0.092376):12.0789):1.82752):8.71062,((53:17.369806,((54:1.010956,55:1.010956):11.6081,((56:5.741326,(57:5.243585,(58:3.707425,((59:0.898175,60:0.898175):1.72303,(61:1.530585,62:1.530585):1.09062):1.08622):1.53616):0.497741):4.53252,((63:1.888906,64:1.888906):1.78195,(65:3.493419,((66:2.764591,67:2.764591):0.330856,((68:0.803798,69:0.803798):0.568539,(70:1.095873,(71:0.650526,(72:0.254986,(73:0.080714,74:0.080714):0.174272):0.39554):0.445347):0.276464):1.72311):0.397972):0.177437):6.60299):2.34521):4.75075):3.75135,((((75:0.366366,76:0.366366):2.99616,(77:0.326296,78:0.326296):3.03623):12.7766,((79:3.188346,80:3.188346):3.11912,((((((((81:0.1686788,82:0.1686788):0.0841685,83:0.2528473):0.850448,(((84:0.3675796,85:0.3675796):0.0512967,86:0.4188763):0.52391,87:0.9427863):0.160509):0.0919597,88:1.195255):1.13958,89:2.334835):0.714346,(90:2.730403,(91:0.809383,(92:0.7502208,93:0.7502208):0.0591622):1.92102):0.318778):0.056575,(94:2.209441,95:2.209441):0.896315):1.81764,(96:3.714016,(((97:0.068772,98:0.068772):1.66325,(99:0.070482,100:0.070482):1.66154):0.302564,((101:0.190198,102:0.190198):0.715338,(103:0.477298,104:0.477298):0.428238):1.12905):1.67943):1.20938):1.38407):9.83166):2.3815,((105:7.819396,(106:6.974933,((107:2.253823,108:2.253823):2.05752,(109:3.171553,110:3.171553):1.13979):2.66359):0.844463):5.50107,(((111:1.151916,112:1.151916):7.77974,(((113:0.029116,114:0.029116):3.43092,(115:0.123176,116:0.123176):3.33686):2.34752,((117:2.048936,118:2.048936):2.04168,(((((119:0.107809,120:0.107809):1.55941,121:1.667219):0.67576,122:2.342979):0.664089,(123:2.758613,(124:2.636987,125:2.636987):0.121626):0.248455):0.312444,((126:1.130777,127:1.130777):0.774345,((128:0.366642,129:0.366642):1.27528,130:1.641922):0.2632):1.41439):0.771104):1.71694):3.1241):1.76994,131:10.701596):2.61887):5.20016):2.60053):1.58826):15.6178):9.66686);
+END;
