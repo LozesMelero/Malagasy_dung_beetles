@@ -14,15 +14,20 @@ library(phangorn)
 library(tidyverse)
 
 ## Load Lemurs tree from Upham et al. (2019) -----------------------------------
-#tree <-read.nexus("Data/Lemurs/Upham_lemurs.nex")
-tree <-read.nexus("Data/Strepsirrhini_Upham.nex")
+#tree <-read.nexus("Data/Tree/Strepsirrhini_Upham.nex")
+## Cleaning tip labels to keep only species names ------------------------------
+tree[["tip.label"]] <- sub("^([^_]+_[^_]+).*", "\\1", tree[["tip.label"]])
+
+## Load Lemurs tree from Herrera & Dávalos (2016) ------------------------------
+tree <-read.nexus("Data/Tree/Strepsirrhini_Herrera&Davalos.nex")
+
+
 plot(tree, cex=.4)
+nodelabels()
 
 tree <- force.ultrametric(tree, method = "extend")
 is.ultrametric(tree)
 
-## Cleaning tip labels to keep only species names ------------------------------
-tree[["tip.label"]] <- sub("^([^_]+_[^_]+).*", "\\1", tree[["tip.label"]])
 
 ## Removing synonyms — Microcebus taxonomic revision Van Elst et al. (2024) ----
 tree <- drop.tip(tree, c("Microcebus_bongolavensis", 
@@ -34,25 +39,16 @@ tree <- drop.tip(tree, c("Microcebus_bongolavensis",
 Strep_trait <- read_csv(file = "./Data/Strepsirrhini_bodymass.csv")
 
 ## Cleaning Strep matrix -------------------------------------------------------
-Loris_spp <- extract.clade(tree, node = 134)$tip.label
+Loris_spp <- extract.clade(tree, node = 221)$tip.label #making sure to get the right node number depending on the tree choosen 
 species_to_drop <- setdiff(Loris_spp, Strep_trait$Species)
 tree <- drop.tip(tree, species_to_drop)
 
 ## Exporting cleaned tree for lather analysis analysis -------------------------
-write.nexus(tree, file = "Data/Strep_tree.nex")
+#write.nexus(tree, file = "Data/Strep_tree.nex")
 
 ## CLeaning Body mass database--------------------------------------------------
 Strep_trait <- Strep_trait %>%
   mutate(`AdultBodyMass(g)` = na_if(`AdultBodyMass(g)`, -999)) # -999 —> NA 
-
-## Removing species in the database that are not in the tree -------------------
-species_to_remove <- setdiff(
-  c(Strep_trait$Species[Strep_trait$Family == "Galagidae"],
-    Strep_trait$Species[Strep_trait$Family == "Lorisidae"]),
-  Loris_spp)
-
-Strep_trait <- Strep_trait %>%
-  filter(!Species %in% species_to_remove)
 
 ## Bis- Removing synonyms — Microcebus Van Elst et al. (2024) ------------------
 Strep_trait <- Strep_trait %>%
@@ -68,6 +64,21 @@ Strep_trait <- Strep_trait %>%
   mutate(Species = recode(Species,
     "Microcebus_danfossorum" = "Microcebus_danfossi",
     "Lepilemur_tymerlachsonorum" = "Lepilemur_tymerlachsoni"))
+
+
+Strep_trait <- Strep_trait %>%
+  filter(Species %in% tree$tip.label)
+
+
+## Removing species in the database that are not in the tree -------------------
+species_to_remove <- setdiff(
+  c(Strep_trait$Species[Strep_trait$Family == "Galagidae"],
+    Strep_trait$Species[Strep_trait$Family == "Lorisidae"]),
+  Loris_spp)
+
+Strep_trait <- Strep_trait %>%
+  filter(!Species %in% species_to_remove)
+
 
 ## Saving for other R scripts --------------------------------------------------
 save(tree, Strep_trait, file = "Data/Lemurs/Lemurs_data_cleaned.RData")
