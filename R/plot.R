@@ -1,6 +1,6 @@
 # 1. Définir les lémuriens (tout sauf l'outgroup) --------------------------
 # Option A : lister les lorisiformes
-outgroup_tips <- extract.clade(tree, node = 131)$tip.label
+outgroup_tips <- extract.clade(tree, node = 205)$tip.label
 
 outgroup_tips <- intersect(outgroup_tips, tree$tip.label)
 lemur_tips    <- setdiff(tree$tip.label, outgroup_tips)

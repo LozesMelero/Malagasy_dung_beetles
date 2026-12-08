@@ -19,10 +19,6 @@ body_mass <- body_mass[tree$tip.label]
 is.na(body_mass)
 body_mass<- body_mass[!is.na(body_mass)]
 
-## Removing tip with NA on the tree --------------------------------------------
-tips_to_drop <- setdiff(tree$tip.label,names(body_mass))
-tree <- drop.tip(tree,tips_to_drop)
-
 ## Verification ----------------------------------------------------------------
 length(body_mass);Ntip(tree)
 name.check(tree, body_mass)
@@ -46,7 +42,7 @@ plot(tree)
 nodelabels()
 
 # Bayesian inference
-load("Data/Lemurs/ASR.RData")
+#load("Data/Lemurs/ASR.RData")
 fit <- anc.Bayes(tree,
                  x,
                  ngen = 1.5e7,
@@ -67,6 +63,21 @@ post <- post[-seq_len(floor(nrow(post) * 0.2)), ]
 ess_all <- effectiveSize(as.mcmc(post[, colnames(post) != "gen"]))
 min(ess_all)
 plot(post[, "sig2"], type = "l")
+
+# Run this only if they are nodes under 200
+bad <- as.numeric(names(ess_all)[ess_all < 200])
+bad <- bad[!is.na(bad)]
+plot(tree, cex = 0.5)
+nodelabels(node = bad, bg = "red", cex = 0.6)
+
+
+set.seed(1)
+fit <- anc.Bayes(tree,
+                 x,
+                 ngen = 5e7,
+                 control = list(sample = 10000))
+fit
+
 
 
 # Posterior of evolutionary rate
